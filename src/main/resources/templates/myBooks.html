@@ -7,15 +7,19 @@
 </head>
 <body>
 
-<div id="content" class="container my-5 col-md-6">
-    <table class="table table-striped table-hover">
-        <thead>
+<div id="content" class="container my-5 col-lg-7">
+
+    <div class="card p-4 shadow-sm">
+        <h4 class="text-center mb-4">📚 My Book List</h4>
+
+    <table class="table table-hover align-middle">
+        <thead class="table-dark">
             <tr>
                 <th scope="col">Id</th>
                 <th scope="col">Book Name</th>
                 <th scope="col">Author</th>
                 <th scope="col">Price</th>
-                <th scope="col">Action</th>
+                <th scope="col" class="text-center">Action</th>
             </tr>
         </thead>
         <tbody>
@@ -23,11 +27,15 @@
                 <th scope="row" th:text="${b.id}"></th>
                 <td th:text="${b.name}"></td>
                 <td th:text="${b.author}"></td>
-                <td th:text="${b.price}"></td>
-                <td><a style="color: red" th:href="@{/deleteMyList/{id}(id= ${b.id})}"><i class="fa-solid fa-trash"></i></a></td>
+                <td> ₹ <span th:text="${b.price}"></span></td>
+                <td class="text-center">
+                    <a style="color: red" th:href="@{/deleteMyList/{id}(id= ${b.id})}"><i class="fa-solid fa-trash"></i>
+                    </a>
+                </td>
             </tr>
         </tbody>
     </table>
+        </div>
 </div>
 </body>
 </html>

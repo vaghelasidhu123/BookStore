@@ -6,28 +6,30 @@
 </head>
 <body>
 <div id="content">
-    <form class="container my-5 p-5" data-th-action="@{/save}" method="post">
-        <h4><center>New Book Register</center></h4>
+
+    <form class="container my-5 p-4 col-md-5 bg-white border rounded shadow-sm"  data-th-action="@{/save}" method="post">
+        <h4 class="text-center mb-3">📘 New Book Register</h4>
         <div class="mb-3">
-            <label for="name" class="form-label">Book Name
+            <label for="name" class="form-label fw-semibold">Book Name
             </label> <input type="text" id="name" class="form-control" name="name">
         </div>
 
         <div class="mb-3">
-            <label for="author" class="form-label">Book Author
+            <label for="author" class="form-label fw-semibold">Book Author
             </label> <input type="text" id="author" class="form-control" name="author">
         </div>
 
         <div class="mb-3">
-            <label for="price" class="form-label">Book Price
+            <label for="price" class="form-label fw-semibold">Book Price
             </label> <input type="text" id="price" class="form-control" name="price">
         </div>
 
-        <div class="mb-3 text-center my-2">
+        <div class="mb-3 text-center mt-4">
             <button type="submit" class="btn btn-primary">Update</button>
         </div>
     </form>
-</div>
+    </div>
+
 
 </body>
 </html>
